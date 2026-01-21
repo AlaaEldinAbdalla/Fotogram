@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fotogram</title>
+  <link rel="icon" type="image/png" href="./favicon/favicon.png">
+  <link rel="stylesheet" href="src/style.css">
+</head>
+
+<body>
+  <!-- BLOCK 1️⃣: Header -->
+  <header class="pageHeader">
+    <div class="pageHeaderContent">
+      <div class="logoContainer">
+        <img src="./logo/logo.svg" alt="" class="logoImage">
+      </div>
+    </div>
+  </header>
+
+  <!-- BLOCK 2️⃣: Galerie -->
+  <main class="mainPage">
+
+    <div class="mainContent">
+
+      <h2 class="subtitle">Your personal photo album</h2>
+
+      <div aria-haspopup="dialog" aria-controls="bilderDialog" onclick="openDialog(event)" id="galerieBilder"
+        class="galerieBilder">
+        <img class="galerieBild" src="./img/beach_01.jpg" alt="Beach">
+        <img class="galerieBild" src="./img/beach_02.jpg" alt="Beach 2">
+        <img class="galerieBild" src="./img/city.jpg" alt="City">
+        <img class="galerieBild" src="./img/dolomites.jpg" alt="Dolomites">
+        <img class="galerieBild" src="./img/fassa-valley.jpg" alt="Fassa Valley">
+        <img class="galerieBild" src="./img/forest.jpg" alt="Forest">
+        <img class="galerieBild" src="./img/mountain_01.jpg" alt="Mountain 1">
+        <img class="galerieBild" src="./img/mountain_02.jpg" alt="Mountain 2">
+        <img class="galerieBild" src="./img/sailboat.jpg" alt="Sailboat">
+        <img class="galerieBild" src="./img/waves.jpg" alt="Waves">
+      </div>
+
+    </div>
+  </main>
+
+  <!-- BLOCK 2️⃣: Bilder-Dialog -->
+  <dialog onclick="closeDialogBackdrop(this, event)" aria-describedby="dialogDescr" aria-labelledby="dialogTitle"
+    id="bilderDialog" class="bilderDialog">
+
+    <div class="dialogContent">
+
+      <header class="dialogHeader">
+        <h2 id="dialogTitle" class="dialogTitle">
+          Let’s enjoy beautiful moments together
+        </h2>
+      </header>
+
+      <main id="dialogDescr" class="dialogBody">
+
+        <section class="dialogBildContainer">
+          <img id="dialogBild" class="dialogBild" src="" alt="" aria-describedby="imgCounter">
+        </section>
+
+        <section class="dialogNavigation">
+
+          <button class="nav-btn prevBild" onclick="prevBild()" aria-label="Vorheriges Bild">
+            &#10094;
+          </button>
+
+          <div class="imgCounter" id="imgCounter" aria-live="polite">
+          </div>
+
+          <button class="nav-btn nextBild" onclick="nextBild()" aria-label="Nächstes Bild">
+            &#10095;
+          </button>
+
+        </section>
+
+      </main>
+
+      <footer class="dialogFooter">
+        <button class="closeDialog" onclick="closeDialog()" aria-label="Dialog schließen">
+          Close
+        </button>
+      </footer>
+
+    </div>
+  </dialog>
+
+  <!-- BLOCK 3️⃣: Footer -->
+  <footer class="pageFooter">
+    <div class="pageFooterContent">
+      <p class="pageFooterCopy">© 2026 AEA. Alle Rechte vorbehalten.</p>
+    </div>
+  </footer>
+
+  <!-- BLOCK 4️⃣: Einbindung: JS -->
+  <script src="src/script.js"></script>
+
+</body>
+
+
+</html>
