@@ -24,7 +24,6 @@ body {
   background-color: var(--bg_darkblue_light);
   padding: 40px 20px;
   min-height: 60px;
-  width: 100%;
 }
 .pageHeaderContent {
   display: flex;
@@ -49,7 +48,7 @@ body {
 .logoImage {
   width: 175px;
 }
-/* -- BLOCK 2️⃣-- */
+/* -- 2️⃣: Main block -- */
 .mainPage {
   flex: 1;
   background-color: var(--bg_darkblue_dark);
@@ -60,7 +59,6 @@ body {
   max-width: 1440px;
   padding-bottom: 30px;
   margin: 0 auto;
-  width: 100%;
 }
 .subtitle {
   text-align: center;
@@ -197,7 +195,7 @@ body {
 }
 .closeDialog {
   border: none;
-  background-color: rgba(0, 0, 0, 0.45);
+  background-color: #0d3240;
   color: #fff;
   border-radius: 5px;
   cursor: pointer;
@@ -208,6 +206,7 @@ body {
 .closeDialog:hover {
   background-color: #a6880f;
 }
+
 .nav-btn {
   position: absolute;
   top: 50%;
@@ -284,7 +283,6 @@ body {
   background-color: var(--bg_darkblue_light);
   padding: 40px 20px;
   min-height: 60px;
-  width: 100%;
 }
 .pageFooterContent {
   max-width: 1440px;
